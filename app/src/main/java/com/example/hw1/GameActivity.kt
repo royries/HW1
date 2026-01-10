@@ -190,11 +190,14 @@ class GameActivity : AppCompatActivity() {
             object : TiltCallback {
                 override fun tiltX() {
                     val x = tiltDetector?.lastX ?: 0f
+
                     if (x > 0) {
-                        val state = gameManager.movePlayerRight()
+                        // phone tilted LEFT → move player LEFT
+                        val state = gameManager.movePlayerLeft()
                         applyStateToUi(state)
                     } else {
-                        val state = gameManager.movePlayerLeft()
+                        // phone tilted RIGHT → move player RIGHT
+                        val state = gameManager.movePlayerRight()
                         applyStateToUi(state)
                     }
                 }
@@ -203,6 +206,7 @@ class GameActivity : AppCompatActivity() {
             }
         )
     }
+
 
     private fun applyStateToUi(state: GameState) {
         // Hide all
