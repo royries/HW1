@@ -3,4 +3,8 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="green">#8BC34A</color>
+    <color name="game_primary">#FF9800</color>
+    <color name="game_primary_dark">#F57C00</color>
+    <color name="game_panel_bg">#99000000</color>
+    <color name="game_text_color">#FFFFFF</color>
 </resources>

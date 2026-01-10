@@ -1,3 +1,10 @@
 <resources>
-    <string name="app_name">HW1</string>
+    <string name="app_name">CatMouseCheese</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="msg_crash">Crash! 💥</string>
+    <string name="game_over_title">Game Over</string>
+    <string name="menu_slow">Buttons - Slow</string>
+    <string name="menu_fast">Buttons - Fast</string>
+    <string name="menu_sensor">Sensor</string>
+    <string name="menu_highscores">Highscores</string>
 </resources>
