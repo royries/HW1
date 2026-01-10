@@ -87,3 +87,17 @@ This prevents sensitive credentials from being exposed.
 2. Open it in Android Studio
 3. Configure a valid Google Maps API key
 4. Sync Gradle and run on an emulator or physical device
+
+---
+### Menu Screen
+<img src="https://github.com/user-attachments/assets/41545f34-7f1f-44c7-8bf1-b2f6482923b5" width="250"/>
+
+### Game Screen
+<img src="https://github.com/user-attachments/assets/96acfbfb-9501-48f6-9740-9e06b8987f08" width="250"/>
+
+### Game Over Screen
+<img src="https://github.com/user-attachments/assets/11f0dca2-2df0-443c-8ef1-4d2fd999e7d5" width="250"/>
+
+### High Scores Screen
+<img src="https://github.com/user-attachments/assets/2865b19d-1ee9-4fa2-b500-909f29f0a3a2" width="250"/>
+
